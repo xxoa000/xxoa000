@@ -42,11 +42,11 @@
 <td width="33%" valign="top">
 <h3>TIL</h3>
 <!-- TIL:START -->
-<p><a href="https://github.com/xxoa000/TIL/blob/7e5302f9f2ebe6a8ed453d9009a6f1315cd46029/VibeCoding/Ollama/SETUP.md">SETUP</a> - 2026-11-19</p>
-<p><a href="https://github.com/xxoa000/TIL/blob/7e5302f9f2ebe6a8ed453d9009a6f1315cd46029/Python/FastAPI/SETUP.md">전체 프로젝트 폴더 생성</a> - 2026-11-04</p>
-<p><a href="https://github.com/xxoa000/TIL/blob/7e5302f9f2ebe6a8ed453d9009a6f1315cd46029/Python/MachineLearning/SETUP.md">개발환경 만들기</a> - 2026-11-01</p>
-<p><a href="https://github.com/xxoa000/TIL/blob/7e5302f9f2ebe6a8ed453d9009a6f1315cd46029/Python/Pytorch/SETUP.md">파이토치 설치</a> - 2026-10-18</p>
-<p><a href="https://github.com/xxoa000/TIL/blob/7e5302f9f2ebe6a8ed453d9009a6f1315cd46029/git/github-actions.md">GitHub Actions로 프로필 README 자동 업데이트</a> - 2026-10-14</p>
+<p><a href="https://github.com/xxoa000/TIL/blob/741fe769fc837beedeaf9d51a0e6a0776718b209/VibeCoding/Ollama/SETUP.md">SETUP</a> - 2026-11-19</p>
+<p><a href="https://github.com/xxoa000/TIL/blob/741fe769fc837beedeaf9d51a0e6a0776718b209/Python/FastAPI/SETUP.md">전체 프로젝트 폴더 생성</a> - 2026-11-04</p>
+<p><a href="https://github.com/xxoa000/TIL/blob/741fe769fc837beedeaf9d51a0e6a0776718b209/Python/MachineLearning/SETUP.md">개발환경 만들기</a> - 2026-11-01</p>
+<p><a href="https://github.com/xxoa000/TIL/blob/741fe769fc837beedeaf9d51a0e6a0776718b209/Python/Pytorch/SETUP.md">파이토치 설치</a> - 2026-10-18</p>
+<p><a href="https://github.com/xxoa000/TIL/blob/741fe769fc837beedeaf9d51a0e6a0776718b209/git/github-actions.md">GitHub Actions로 프로필 README 자동 업데이트</a> - 2026-10-14</p>
 <p><a href="https://github.com/xxoa000/TIL">More on TIL</a></p>
 <!-- TIL:END -->
 </td>
